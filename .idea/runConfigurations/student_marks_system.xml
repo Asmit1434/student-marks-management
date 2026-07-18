@@ -1,0 +1,38 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Student Marks System (Cargo Tomcat)" type="TomcatLocalConfiguration" factoryName="Tomcat Server" nameIsGenerated="true">
+    <option name="OPEN_BROWSER" value="true" />
+    <option name="URL" value="http://localhost:8080/" />
+    <option name="DEPLOYMENT_TYPE" value="0" />
+    <option name="NAME" value="Tomcat 10.1.20 (Cargo)" />
+    <option name="TOMCAT_HOME" value="$PROJECT_DIR$/target/cargo/extract/apache-tomcat-10.1.20-windows-x64/apache-tomcat-10.1.20" />
+    <option name="TOMCAT_VERSION" value="10.1.20" />
+    <option name="DEFAULT_PORT" value="8080" />
+    <option name="PORT" value="8080" />
+    <option name="SSL_PORT" value="8443" />
+    <option name="SHOT_DOWN_PORT" value="8005" />
+    <option name="AJPPort" value="8009" />
+    <option name="ASSERT_CONTEXT_PATH" value="true" />
+    <option name="PRE_START_SERVER" value="true" />
+    <option name="USE_CUSTOM_HOST" value="false" />
+    <option name="HOST" value="localhost" />
+    <option name="CONTEXT_PATH" value="/" />
+    <option name="PASS_CONTEXT_CMD_LINE" value="true" />
+    <option name="VmOptions" value="" />
+    <option name="CommandLineParameters" value="" />
+    <option name="WORKING_DIR" value="$PROJECT_DIR$" />
+    <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="false" />
+    <option name="ALTERNATIVE_JRE_PATH" />
+    <option name="ENABLE_EXTERNAL_ARTIFACTS_BROWSING" value="true" />
+    <predefined_log_file id="Tomcat" enabled="true" />
+    <RunnerAndConfigurationSettings>
+      <option name="TEST_SEARCH_ENABLED" value="2" />
+    </RunnerAndConfigurationSettings>
+    <Artifacts />
+    <method v="2">
+      <option name="Make" enabled="true" />
+      <option name="MavenPackageProject" enabled="true">
+        <option name="MavenGoal" value="package -DskipTests" />
+      </option>
+    </method>
+  </configuration>
+</component>

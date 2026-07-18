@@ -1,0 +1,111 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< com.studentmarks:student-marks-system >----------------
+[INFO] Building student-marks-system 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ student-marks-system ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ student-marks-system ---
+[INFO] Changes detected - recompiling the module! :input tree
+[INFO] Compiling 32 source files with javac [debug target 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ student-marks-system ---
+[INFO] skip non existing resourceDirectory C:\Users\asmit singh\Desktop\Project_1\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ student-marks-system ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.2:test (default-test) @ student-marks-system ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- war:3.3.2:war (default-war) @ student-marks-system ---
+[INFO] Packaging webapp
+[INFO] Assembling webapp [student-marks-system] in [C:\Users\asmit singh\Desktop\Project_1\target\student-marks-system-1.0-SNAPSHOT]
+[INFO] Processing war project
+[INFO] Copying webapp resources [C:\Users\asmit singh\Desktop\Project_1\src\main\webapp]
+[INFO] Building war: C:\Users\asmit singh\Desktop\Project_1\target\student-marks-system-1.0-SNAPSHOT.war
+[INFO] 
+[INFO] --- cargo:1.10.11:run (default-cli) @ student-marks-system ---
+[INFO] Resolved container artifact org.codehaus.cargo:cargo-core-container-tomcat:jar:1.10.11 for container tomcat10x
+[INFO] Tomcat 10.1.20 starting...
+[INFO] Deploying [C:\Users\asmit singh\Desktop\Project_1\target\student-marks-system-1.0-SNAPSHOT.war] to [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps]...
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.tomcat.util.digester.SetPropertiesRule begin
+[INFO] WARNING: Match [Server/Service/Connector] failed to set property [emptySessionPath] to [cargo.tomcat.connector.emptySessionPath]
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Server version name:   Apache Tomcat/10.1.20
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Server built:          Mar 19 2024 12:49:58 UTC
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Server version number: 10.1.20.0
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: OS Name:               Windows 11
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: OS Version:            10.0
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Architecture:          amd64
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Java Home:             C:\Program Files\Java\jdk-17
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: JVM Version:           17.0.12+8-LTS-286
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: JVM Vendor:            Oracle Corporation
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: CATALINA_BASE:         C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: CATALINA_HOME:         C:\Users\asmit singh\Desktop\Project_1\target\cargo\extract\apache-tomcat-10.1.20-windows-x64\apache-tomcat-10.1.20
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Command line argument: -Xms128m
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Command line argument: -Xmx512m
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Command line argument: -Dcatalina.home=C:\Users\asmit singh\Desktop\Project_1\target\cargo\extract\apache-tomcat-10.1.20-windows-x64\apache-tomcat-10.1.20
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Command line argument: -Dcatalina.base=C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Command line argument: -Djava.io.tmpdir=C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\temp
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.VersionLoggerListener log
+[INFO] INFO: Command line argument: -Djava.util.logging.config.file=C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\conf/logging.properties
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.core.AprLifecycleListener lifecycleEvent
+[INFO] INFO: Loaded Apache Tomcat Native library [2.0.7] using APR version [1.7.4].
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.core.AprLifecycleListener initializeSSL
+[INFO] INFO: OpenSSL successfully initialized [OpenSSL 3.0.13 30 Jan 2024]
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.coyote.AbstractProtocol init
+[INFO] INFO: Initializing ProtocolHandler ["http-nio-8080"]
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.Catalina load
+[INFO] INFO: Server initialization in [593] milliseconds
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.core.StandardService startInternal
+[INFO] INFO: Starting service [Catalina]
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.core.StandardEngine startInternal
+[INFO] INFO: Starting Servlet engine: [Apache Tomcat/10.1.20]
+[INFO] Jun 05, 2026 10:45:49 PM org.apache.catalina.startup.HostConfig deployWAR
+[INFO] INFO: Deploying web application archive [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps\cargocpc.war]
+[INFO] Jun 05, 2026 10:45:50 PM org.apache.catalina.startup.HostConfig deployWAR
+[INFO] INFO: Deployment of web application archive [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps\cargocpc.war] has finished in [376] ms
+[INFO] Jun 05, 2026 10:45:50 PM org.apache.catalina.startup.HostConfig deployWAR
+[INFO] INFO: Deploying web application archive [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps\ROOT.war]
+[INFO] Jun 05, 2026 10:45:51 PM org.apache.jasper.servlet.TldScanner scanJars
+[INFO] INFO: At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+[INFO] Jun 05, 2026 10:45:51 PM org.apache.catalina.startup.HostConfig deployWAR
+[INFO] INFO: Deployment of web application archive [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps\ROOT.war] has finished in [1,443] ms
+[INFO] Jun 05, 2026 10:45:51 PM org.apache.catalina.startup.HostConfig deployDirectory
+[INFO] INFO: Deploying web application directory [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps\host-manager]
+[INFO] Jun 05, 2026 10:45:51 PM org.apache.catalina.startup.HostConfig deployDirectory
+[INFO] INFO: Deployment of web application directory [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps\host-manager] has finished in [66] ms
+[INFO] Jun 05, 2026 10:45:51 PM org.apache.catalina.startup.HostConfig deployDirectory
+[INFO] INFO: Deploying web application directory [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps\manager]
+[INFO] Jun 05, 2026 10:45:51 PM org.apache.catalina.startup.HostConfig deployDirectory
+[INFO] INFO: Deployment of web application directory [C:\Users\asmit singh\Desktop\Project_1\target\cargo\configurations\tomcat10x\webapps\manager] has finished in [60] ms
+[INFO] Jun 05, 2026 10:45:51 PM org.apache.coyote.AbstractProtocol start
+[INFO] INFO: Starting ProtocolHandler ["http-nio-8080"]
+[INFO] Jun 05, 2026 10:45:51 PM org.apache.catalina.startup.Catalina start
+[INFO] INFO: Server startup in [2085] milliseconds
+[INFO] Tomcat 10.1.20 started on port [8080]
+[INFO] Press Ctrl-C to stop the container...
+[INFO] SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+[INFO] SLF4J: Defaulting to no-operation (NOP) logger implementation
+[INFO] SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.

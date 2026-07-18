@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aspnetde disabled="true"/>
+<project-module-deployment core-plugin-version="2.0" deploy-mode="flat" enabled="true" exportable="false" module="student-marks-system" pack-children="true" pack-extensions="false"/>
