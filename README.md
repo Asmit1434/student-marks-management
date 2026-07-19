@@ -223,6 +223,8 @@ Student_marks_management_system/
 
 ## Prerequisites
 
+> **Important:** This project is designed to run on **Eclipse IDE** with Tomcat server plugin. VS Code is not recommended as it may cause deployment issues.
+
 ### Required Software
 
 | Software | Version | Download |
@@ -231,7 +233,7 @@ Student_marks_management_system/
 | **Maven** | 3.6 or higher | [Download](https://maven.apache.org/) |
 | **MySQL** | 8.0 or higher | [Download](https://dev.mysql.com/downloads/mysql/) |
 | **Apache Tomcat** | 10.1 or higher | [Download](https://tomcat.apache.org/) |
-| **IDE** | Eclipse/IntelliJ/VS Code | Optional |
+| **IDE** | **Eclipse** (Recommended) | [Download](https://www.eclipse.org/downloads/) |
 
 ### System Requirements
 
@@ -297,15 +299,17 @@ Student_marks_management_system/
    http://localhost:8080/student-marks/login
    ```
 
-### Option 3: Using IDE (Eclipse/IntelliJ)
+### Option 3: Using Eclipse IDE (Recommended)
+
+> **Note:** This project is optimized for Eclipse. VS Code may cause deployment issues with JSP/Servlet projects.
 
 1. **Import the project:**
-   - Open IDE
+   - Open Eclipse IDE
    - File → Import → Maven → Existing Maven Projects
    - Select project root directory
    - Wait for dependencies to download
 
-2. **Configure Server:**
+2. **Configure Tomcat Server:**
    - Window → Preferences → Server → Runtime Environments
    - Add Apache Tomcat 10.1
    - Right-click project → Run As → Run on Server
