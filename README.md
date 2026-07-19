@@ -453,6 +453,28 @@ Student_marks_management_system/
 
 ---
 
+## Screenshots
+
+### Login Page
+![Login Page](screenshot/Screenshot%202026-07-19%20183238.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshot/Screenshot%202026-07-19%20183251.png)
+
+### Feedback Management
+![Feedback Management](screenshot/Screenshot%202026-07-19%20183301.png)
+
+### Teacher Dashboard
+![Teacher Dashboard](screenshot/Screenshot%202026-07-19%20183313.png)
+
+### Student Dashboard
+![Student Dashboard](screenshot/Screenshot%202026-07-19%20183326.png)
+
+### MySQL Database
+![MySQL Database](screenshot/Screenshot%202026-07-19%20183421.png)
+
+---
+
 ## Performance Metrics
 
 | Metric | Value |
