@@ -453,6 +453,66 @@ Student_marks_management_system/
 
 ---
 
+## Requirements & Step-by-Step Execution
+
+### System Requirements
+| Requirement | Details |
+|-------------|---------|
+| **Java** | JDK 17 or higher |
+| **Maven** | 3.6 or higher |
+| **MySQL** | 8.0 or higher (running on localhost:3306) |
+| **Browser** | Chrome, Firefox, or Edge |
+| **RAM** | 4 GB minimum (8 GB recommended) |
+| **Disk Space** | 500 MB for dependencies |
+
+### Step 1: Clone the Repository
+```bash
+git clone https://github.com/Asmit1434/student-marks-management.git
+cd student-marks-management
+```
+
+### Step 2: Start MySQL Service
+Ensure MySQL 8.0+ is installed and running on `localhost:3306`.
+```bash
+# Verify MySQL is running
+mysql -u root -p
+```
+
+### Step 3: Build the Project
+```bash
+mvn clean package -DskipTests
+```
+
+### Step 4: Deploy to Tomcat
+The project uses Cargo plugin to auto-deploy. Run:
+```bash
+mvn cargo:run
+```
+This will:
+- Start Tomcat on port 8080
+- Deploy the WAR file
+- Create database tables automatically
+
+### Step 5: Access the Application
+Open browser and navigate to:
+```
+http://localhost:8080/login
+```
+
+### Step 6: Login with Demo Credentials
+| Role | Username | Password |
+|------|----------|----------|
+| Admin | admin | admin123 |
+| Teacher | teacher1 | teacher123 |
+| Student | student1 | student123 |
+
+### Step 7: Explore the Application
+1. **Admin Dashboard** - View statistics, manage students/courses/marks
+2. **Teacher Dashboard** - Enter marks, view assigned courses
+3. **Student Dashboard** - View marks, feedback, GPA
+
+---
+
 ## Screenshots
 
 ### Login Page
